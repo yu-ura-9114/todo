@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODOアプリ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>TODO リスト</h1>
+        </header>
+
+        <div class="input-section">
+            <form id="todo-form">
+                <input
+                    type="text"
+                    id="todo-input"
+                    placeholder="新しいタスクを入力..."
+                    autocomplete="off"
+                    required
+                    aria-label="新しいタスク"
+                >
+                <button type="submit" class="btn-add">追加</button>
+            </form>
+        </div>
+
+        <div class="todo-list-section">
+            <ul id="todo-list" class="todo-list">
+                <!-- TODOアイテムがここに動的に追加されます -->
+            </ul>
+        </div>
+
+        <div class="footer">
+            <p id="todo-count">タスク: 0件</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
